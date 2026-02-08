@@ -1,0 +1,56 @@
+{
+  "agents": [
+    {
+      "name": "Knowledge Retrieval Agent",
+      "agent_id": "698901aa903d92af80cccd10",
+      "type": "sub-agent",
+      "description": "Searches website knowledge base to find accurate, relevant information matching customer queries using semantic search",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "has_knowledge_base": true,
+      "rag_id": "6989019fde7de278e55d2d60",
+      "rag_name": "customerservicekb0kzv"
+    },
+    {
+      "name": "Response Generator Agent",
+      "agent_id": "698901bf903d92af80cccd11",
+      "type": "sub-agent",
+      "description": "Crafts natural, empathetic responses tailored to each channel's format and tone requirements while maintaining brand consistency",
+      "model": "claude-sonnet-4-5",
+      "provider": "Anthropic"
+    },
+    {
+      "name": "Escalation Analyzer Agent",
+      "agent_id": "698901d57b0e3eacc4301938",
+      "type": "sub-agent",
+      "description": "Evaluates conversation sentiment, complexity, and customer frustration to determine when human handoff is required",
+      "model": "gpt-4.1",
+      "provider": "OpenAI"
+    },
+    {
+      "name": "Customer Service Coordinator",
+      "agent_id": "69890200088744b32a9829ab",
+      "type": "manager",
+      "description": "Orchestrates multi-channel customer queries, routes to specialized sub-agents, aggregates responses, and ensures consistent brand voice across all touchpoints",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "managed_agents": [
+        "698901aa903d92af80cccd10",
+        "698901bf903d92af80cccd11",
+        "698901d57b0e3eacc4301938"
+      ],
+      "integrations": [
+        {
+          "tool_name": "slack",
+          "tool_source": "composio",
+          "actions": ["SLACK_FETCH_CONVERSATION_HISTORY", "SLACK_SENDS_A_MESSAGE_TO_A_SLACK_CHANNEL"]
+        },
+        {
+          "tool_name": "gmail",
+          "tool_source": "composio",
+          "actions": ["GMAIL_FETCH_EMAILS", "GMAIL_REPLY_TO_THREAD"]
+        }
+      ]
+    }
+  ]
+}

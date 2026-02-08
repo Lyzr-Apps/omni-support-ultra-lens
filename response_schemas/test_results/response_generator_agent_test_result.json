@@ -1,0 +1,15 @@
+{
+  "agent_name": "Response Generator Agent",
+  "agent_id": "698901bf903d92af80cccd11",
+  "test_message": "A customer on web chat asks: How do I track my order? The knowledge base found: Orders can be tracked via the Orders page in your account dashboard. Generate a web chat response.",
+  "expected_purpose": "Crafts channel-appropriate customer responses",
+  "timestamp": "2026-02-08T21:40:11.732608",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "```json\n{\n  \"status\": \"success\",\n  \"result\": {\n    \"summary\": \"Provided clear, concise web chat response directing customer to track their order via the account dashboard's Orders page\",\n    \"data\": {\n      \"response_text\": \"Hi there! \ud83d\udc4b You can easily track your order by logging into your account and visiting the Orders page in your dashboard. There you'll find real-time updates on your order status and tracking information. Need help finding it?\",\n      \"channel_format\": \"web_chat\",\n      \"suggested_actions\": [\n        \"Provide direct link to Orders page if available\",\n        \"Offer assistance with login if customer encounters issues\",\n        \"Ask for order number if customer needs immediate status update\"\n      ],\n      \"tone\": \"friendly, helpful, and conversational\"\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"Response Generator Agent\",\n    \"timestamp\": \"2025-01-20T10:30:00Z\"\n  }\n}\n```"
+  },
+  "raw_response": "```json\n{\n  \"status\": \"success\",\n  \"result\": {\n    \"summary\": \"Provided clear, concise web chat response directing customer to track their order via the account dashboard's Orders page\",\n    \"data\": {\n      \"response_text\": \"Hi there! \ud83d\udc4b You can easily track your order by logging into your account and visiting the Orders page in your dashboard. There you'll find real-time updates on your order status and tracking information. Need help finding it?\",\n      \"channel_format\": \"web_chat\",\n      \"suggested_actions\": [\n        \"Provide direct link to Orders page if available\",\n        \"Offer assistance with login if customer encounters issues\",\n        \"Ask for order number if customer needs immediate status update\"\n      ],\n      \"tone\": \"friendly, helpful, and conversational\"\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"Response Generator Agent\",\n    \"timestamp\": \"2025-01-20T10:30:00Z\"\n  }\n}\n```"
+}

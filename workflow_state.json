@@ -1,0 +1,57 @@
+{
+  "workflow_name": "OmniChannel Customer Service Hub",
+  "pattern": "manager-subagent",
+  "created_at": "2026-02-08",
+  "knowledge_base": {
+    "name": "customer_service_kb",
+    "rag_id": "6989019fde7de278e55d2d60",
+    "rag_name": "customerservicekb0kzv",
+    "description": "Website content knowledge base for customer service - includes FAQs, product info, policies, and help articles"
+  },
+  "agents": {
+    "knowledge_retrieval_agent": {
+      "agent_id": "698901aa903d92af80cccd10",
+      "name": "Knowledge Retrieval Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "has_knowledge_base": true,
+      "schema_file": "/app/nextjs-project/response_schemas/knowledge_retrieval_agent_response.json"
+    },
+    "response_generator_agent": {
+      "agent_id": "698901bf903d92af80cccd11",
+      "name": "Response Generator Agent",
+      "type": "sub-agent",
+      "model": "claude-sonnet-4-5",
+      "provider": "Anthropic",
+      "schema_file": "/app/nextjs-project/response_schemas/response_generator_agent_response.json"
+    },
+    "escalation_analyzer_agent": {
+      "agent_id": "698901d57b0e3eacc4301938",
+      "name": "Escalation Analyzer Agent",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "schema_file": "/app/nextjs-project/response_schemas/escalation_analyzer_agent_response.json"
+    },
+    "customer_service_coordinator": {
+      "agent_id": "69890200088744b32a9829ab",
+      "name": "Customer Service Coordinator",
+      "type": "manager",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "managed_agents": [
+        "698901aa903d92af80cccd10",
+        "698901bf903d92af80cccd11",
+        "698901d57b0e3eacc4301938"
+      ],
+      "schema_file": "/app/nextjs-project/response_schemas/customer_service_coordinator_response.json"
+    }
+  },
+  "agent_ids": [
+    "698901aa903d92af80cccd10",
+    "698901bf903d92af80cccd11",
+    "698901d57b0e3eacc4301938",
+    "69890200088744b32a9829ab"
+  ]
+}

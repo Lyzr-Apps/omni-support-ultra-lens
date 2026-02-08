@@ -1,0 +1,88 @@
+{
+  "agent_name": "customer_service_coordinator",
+  "agent_id": "69890200088744b32a9829ab",
+  "agent_purpose": "Orchestrates the full customer service flow",
+  "description": "Test response file for Customer Service Coordinator - contains actual tested response with field types for UI generation",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "channel": "string",
+        "response_text": "string",
+        "knowledge_found": "boolean",
+        "escalation_needed": "boolean",
+        "escalation_priority": "string",
+        "actions_taken": [
+          "string"
+        ],
+        "suggested_followups": [
+          "string"
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample customer response generated for demonstration purposes. All coordination steps are simulated for this example.",
+      "data": {
+        "channel": "web chat",
+        "response_text": "Thank you for reaching out! How can I assist you today?",
+        "knowledge_found": true,
+        "escalation_needed": false,
+        "escalation_priority": "none",
+        "actions_taken": [
+          "Identified channel as web chat",
+          "Queried Knowledge Retrieval Agent for sample greeting",
+          "Sent context to Response Generator Agent",
+          "Ran Escalation Analyzer Agent (no escalation needed)",
+          "Aggregated results and delivered sample reply"
+        ],
+        "suggested_followups": [
+          "Ask the customer for more details about their query",
+          "Offer assistance with common issues or requests"
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "Customer Service Coordinator",
+      "timestamp": "2024-06-09T08:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-08T21:41:44.027567",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample customer response generated for demonstration purposes. All coordination steps are simulated for this example.",
+      "data": {
+        "channel": "web chat",
+        "response_text": "Thank you for reaching out! How can I assist you today?",
+        "knowledge_found": true,
+        "escalation_needed": false,
+        "escalation_priority": "none",
+        "actions_taken": [
+          "Identified channel as web chat",
+          "Queried Knowledge Retrieval Agent for sample greeting",
+          "Sent context to Response Generator Agent",
+          "Ran Escalation Analyzer Agent (no escalation needed)",
+          "Aggregated results and delivered sample reply"
+        ],
+        "suggested_followups": [
+          "Ask the customer for more details about their query",
+          "Offer assistance with common issues or requests"
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "Customer Service Coordinator",
+      "timestamp": "2024-06-09T08:30:00Z"
+    }
+  }
+}

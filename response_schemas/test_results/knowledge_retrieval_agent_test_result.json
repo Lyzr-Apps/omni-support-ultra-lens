@@ -1,0 +1,26 @@
+{
+  "agent_name": "Knowledge Retrieval Agent",
+  "agent_id": "698901aa903d92af80cccd10",
+  "test_message": "How can I reset my password and what is your refund policy?",
+  "expected_purpose": "Searches website knowledge base for customer query answers",
+  "timestamp": "2026-02-08T21:40:06.571696",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "summary": "No relevant knowledge base content found for password reset and refund policy.",
+      "data": {
+        "answer": "Sorry, we could not find relevant information regarding password reset and refund policy in the knowledge base.",
+        "sources": [],
+        "confidence": 0.0,
+        "found_relevant_content": false
+      }
+    },
+    "metadata": {
+      "agent_name": "Knowledge Retrieval Agent",
+      "timestamp": "2024-06-12T15:25:02Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"summary\": \"No relevant knowledge base content found for password reset and refund policy.\",\n    \"data\": {\n      \"answer\": \"Sorry, we could not find relevant information regarding password reset and refund policy in the knowledge base.\",\n      \"sources\": [],\n      \"confidence\": 0.0,\n      \"found_relevant_content\": false\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"Knowledge Retrieval Agent\",\n    \"timestamp\": \"2024-06-12T15:25:02Z\"\n  }\n}"
+}

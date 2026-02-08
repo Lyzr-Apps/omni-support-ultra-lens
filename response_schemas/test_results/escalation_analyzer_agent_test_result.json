@@ -1,0 +1,29 @@
+{
+  "agent_name": "Escalation Analyzer Agent",
+  "agent_id": "698901d57b0e3eacc4301938",
+  "test_message": "Customer message: I've been trying to get a refund for 3 weeks now and nobody is helping me. This is completely unacceptable and I want to speak to a manager immediately! Context: Customer has contacted support 4 times previously about the same issue.",
+  "expected_purpose": "Evaluates if human handoff is needed",
+  "timestamp": "2026-02-08T21:40:14.884544",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "summary": "Very negative sentiment, high customer frustration, escalation urgently required.",
+      "data": {
+        "sentiment": "very_negative",
+        "complexity": "moderate",
+        "frustration_level": 9,
+        "escalation_needed": true,
+        "escalation_priority": "high",
+        "reasoning": "The customer has made multiple attempts to resolve the same issue (4 previous contacts), uses strong negative language ('completely unacceptable'), and is explicitly demanding to speak to a manager. This demonstrates significant frustration and a failure to resolve the issue through standard support channels.",
+        "recommended_action": "Immediately escalate to a senior or managerial level agent with full context of prior interactions and prioritize resolving the refund issue as soon as possible."
+      }
+    },
+    "metadata": {
+      "agent_name": "Escalation Analyzer Agent",
+      "timestamp": "2024-06-12T18:09:08Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"summary\": \"Very negative sentiment, high customer frustration, escalation urgently required.\",\n    \"data\": {\n      \"sentiment\": \"very_negative\",\n      \"complexity\": \"moderate\",\n      \"frustration_level\": 9,\n      \"escalation_needed\": true,\n      \"escalation_priority\": \"high\",\n      \"reasoning\": \"The customer has made multiple attempts to resolve the same issue (4 previous contacts), uses strong negative language ('completely unacceptable'), and is explicitly demanding to speak to a manager. This demonstrates significant frustration and a failure to resolve the issue through standard support channels.\",\n      \"recommended_action\": \"Immediately escalate to a senior or managerial level agent with full context of prior interactions and prioritize resolving the refund issue as soon as possible.\"\n    }\n  },\n  \"metadata\": {\n    \"agent_name\": \"Escalation Analyzer Agent\",\n    \"timestamp\": \"2024-06-12T18:09:08Z\"\n  }\n}"
+}

@@ -1,0 +1,66 @@
+{
+  "agent_name": "escalation_analyzer_agent",
+  "agent_id": "698901d57b0e3eacc4301938",
+  "agent_purpose": "Evaluates if human handoff is needed",
+  "description": "Test response file for Escalation Analyzer Agent - contains actual tested response with field types for UI generation",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "sentiment": "string",
+        "complexity": "string",
+        "frustration_level": "number",
+        "escalation_needed": "boolean",
+        "escalation_priority": "string",
+        "reasoning": "string",
+        "recommended_action": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Customer requested a sample response; no negative sentiment detected.",
+      "data": {
+        "sentiment": "neutral",
+        "complexity": "simple",
+        "frustration_level": 0,
+        "escalation_needed": false,
+        "escalation_priority": "none",
+        "reasoning": "The message is a straightforward request for a sample with no signs of frustration, negative language, or complexity.",
+        "recommended_action": "Provide the requested sample response or clarify if a specific type of sample is needed."
+      }
+    },
+    "metadata": {
+      "agent_name": "Escalation Analyzer Agent",
+      "timestamp": "2024-06-14T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-08T21:41:40.309159",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Customer requested a sample response; no negative sentiment detected.",
+      "data": {
+        "sentiment": "neutral",
+        "complexity": "simple",
+        "frustration_level": 0,
+        "escalation_needed": false,
+        "escalation_priority": "none",
+        "reasoning": "The message is a straightforward request for a sample with no signs of frustration, negative language, or complexity.",
+        "recommended_action": "Provide the requested sample response or clarify if a specific type of sample is needed."
+      }
+    },
+    "metadata": {
+      "agent_name": "Escalation Analyzer Agent",
+      "timestamp": "2024-06-14T12:00:00Z"
+    }
+  }
+}

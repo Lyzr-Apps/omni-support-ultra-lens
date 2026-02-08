@@ -1,0 +1,67 @@
+{
+  "agent_name": "response_generator_agent",
+  "agent_id": "698901bf903d92af80cccd11",
+  "agent_purpose": "Crafts channel-appropriate customer responses",
+  "description": "Test response file for Response Generator Agent - contains actual tested response with field types for UI generation",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "response_text": "string",
+        "channel_format": "string",
+        "suggested_actions": [
+          "string"
+        ],
+        "tone": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample customer response demonstrating empathetic and professional communication across different channels",
+      "data": {
+        "response_text": "Thank you for reaching out to us! I understand you're looking for assistance, and I'm here to help. To better serve you, could you please provide a bit more detail about what you need? Whether it's information about our products, help with an order, or general questions, I'm happy to guide you through the process. Looking forward to assisting you!",
+        "channel_format": "web_chat",
+        "suggested_actions": [
+          "Ask the customer to specify their inquiry topic",
+          "Offer to direct them to relevant resources or departments",
+          "Provide estimated response time if additional research is needed"
+        ],
+        "tone": "friendly, professional, and helpful"
+      }
+    },
+    "metadata": {
+      "agent_name": "Response Generator Agent",
+      "timestamp": "2025-01-20T08:45:32Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-08T21:41:37.535025",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample customer response demonstrating empathetic and professional communication across different channels",
+      "data": {
+        "response_text": "Thank you for reaching out to us! I understand you're looking for assistance, and I'm here to help. To better serve you, could you please provide a bit more detail about what you need? Whether it's information about our products, help with an order, or general questions, I'm happy to guide you through the process. Looking forward to assisting you!",
+        "channel_format": "web_chat",
+        "suggested_actions": [
+          "Ask the customer to specify their inquiry topic",
+          "Offer to direct them to relevant resources or departments",
+          "Provide estimated response time if additional research is needed"
+        ],
+        "tone": "friendly, professional, and helpful"
+      }
+    },
+    "metadata": {
+      "agent_name": "Response Generator Agent",
+      "timestamp": "2025-01-20T08:45:32Z"
+    }
+  }
+}

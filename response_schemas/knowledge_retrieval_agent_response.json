@@ -1,0 +1,72 @@
+{
+  "agent_name": "knowledge_retrieval_agent",
+  "agent_id": "698901aa903d92af80cccd10",
+  "agent_purpose": "Searches website knowledge base for customer query answers",
+  "description": "Test response file for Knowledge Retrieval Agent - contains actual tested response with field types for UI generation",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "answer": "string",
+        "sources": [
+          {
+            "title": "string",
+            "url": "string"
+          }
+        ],
+        "confidence": "number",
+        "found_relevant_content": "boolean"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample response to demonstrate format and structure.",
+      "data": {
+        "answer": "This is an example answer retrieved from the knowledge base to illustrate how a typical response is presented.",
+        "sources": [
+          {
+            "title": "Sample Knowledge Base Article",
+            "url": "https://example.com/sample-article"
+          }
+        ],
+        "confidence": 0.95,
+        "found_relevant_content": true
+      }
+    },
+    "metadata": {
+      "agent_name": "Knowledge Retrieval Agent",
+      "timestamp": "2024-06-13T17:23:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-08T21:41:31.645799",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample response to demonstrate format and structure.",
+      "data": {
+        "answer": "This is an example answer retrieved from the knowledge base to illustrate how a typical response is presented.",
+        "sources": [
+          {
+            "title": "Sample Knowledge Base Article",
+            "url": "https://example.com/sample-article"
+          }
+        ],
+        "confidence": 0.95,
+        "found_relevant_content": true
+      }
+    },
+    "metadata": {
+      "agent_name": "Knowledge Retrieval Agent",
+      "timestamp": "2024-06-13T17:23:00Z"
+    }
+  }
+}
